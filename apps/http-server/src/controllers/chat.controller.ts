@@ -81,6 +81,10 @@ export const getChatsController: RequestHandler = async(req, res)=>{
         const chats = await prisma.chat.findMany({
             where:{
                 roomId
+            },
+            take: 50,
+            orderBy:{
+                createdAt: "desc"
             }
         })
 
