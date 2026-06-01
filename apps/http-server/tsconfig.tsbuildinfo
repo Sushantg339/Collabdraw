@@ -1,1 +1,1 @@
-{"root":["./src/server.ts","./src/controllers/auth.controller.ts","./src/controllers/chat.controller.ts","./src/middlewares/auth.middleware.ts","./src/routes/auth.routes.ts","./src/routes/chat.routes.ts","./src/routes/main.routes.ts"],"version":"5.9.2"}
+{"root":["./src/server.ts","./src/controllers/auth.controller.ts","./src/controllers/chat.controller.ts","./src/controllers/room.controller.ts","./src/middlewares/auth.middleware.ts","./src/routes/auth.routes.ts","./src/routes/chat.routes.ts","./src/routes/main.routes.ts","./src/routes/room.routes.ts"],"version":"5.9.2"}

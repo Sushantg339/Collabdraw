@@ -113,7 +113,7 @@ wss.on("connection", (ws, request) => {
 
             if (!message) return
 
-            // 🔍 DB check
+            // DB check
             const room = await prisma.room.findUnique({
                 where: { slug: roomName }
             })
@@ -123,7 +123,7 @@ wss.on("connection", (ws, request) => {
                 return
             }
 
-            // 💾 Save chat
+            // Save chat
             await prisma.chat.create({
                 data: {
                     message,
